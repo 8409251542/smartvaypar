@@ -46,7 +46,7 @@ const Navbar = () => {
             {/* Language Switch Button */}
             <button
   onClick={toggleLanguage}
-  className="bg-gray-900 text-white h-12 w-12 rounded-lg flex items-center justify-center hover:bg-gray-700 font-bold"
+  className="bg-gray-900 text-white h-12 w-12 rounded-lg flex items-center justify-center hover:bg-gray-700 font-bold sm:dispay-none transition-all"
 >
   {language === "english" ? "हिं":"ENG"}
 </button>
